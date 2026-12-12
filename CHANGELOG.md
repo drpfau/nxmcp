@@ -40,6 +40,10 @@ Notable changes to nxmcp.
   attempt had built itself (after a lost connection) is never reused by the rollback, also
   when the database was open before: an unclassified timeout can leave such a session
   reporting Active while unusable.
+* nxmcp builds again against NexusDB 4.7537 and later, which no longer ship `nxPatchPPL`
+  (F2613 "Unit 'nxPatchPPL' not found"). The program now uses `nxmcp.PatchPPL`, which links
+  `nxPatchPPL` only when `nxVersionNumber` is below 47537. Older versions keep it: up to 4.7528
+  the engine refuses table restructures without it, which matters in embedded mode.
 
 ### Changed
 

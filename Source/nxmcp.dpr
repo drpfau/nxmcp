@@ -11,7 +11,7 @@ uses
   nxReplacementMemoryManager,
   nxExceptionHook,
   nxExeConst,
-  nxPatchPPL,
+  nxmcp.PatchPPL in 'nxmcp.PatchPPL.pas', // nxPatchPPL, for NexusDB versions that still have it
   nxPatchBetterTypeCast,
 
   System.SysUtils,
