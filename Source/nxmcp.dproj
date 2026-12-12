@@ -81,6 +81,7 @@
         <DelphiCompile Include="$(MainSource)">
             <MainSource>MainSource</MainSource>
         </DelphiCompile>
+        <DCCReference Include="nxmcp.PatchPPL.pas"/>
         <DCCReference Include="dmnx.pas">
             <Form>nxmodule</Form>
             <DesignClass>TDataModule</DesignClass>
